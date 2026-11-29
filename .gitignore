@@ -3,4 +3,5 @@
 !README.md
 !requirements.txt
 !lesson1.py
-!lesson2.py
+!lesson2.py!lesson3.py
+!make_test_image.py
